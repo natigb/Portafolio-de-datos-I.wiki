@@ -16,7 +16,7 @@ _Diagramas de clase o vista estática:_
 Se le dice vista estática porque no se ve como se comporta el sistema en el momento de ejecución. Permite capturar la estructura de los objetos, se representa una clase.
 ¿Cómo se representa una clase?
 
-
+[Clases_img](https://drive.google.com/open?id=1-umAJUil_tuBz5jWIX5rjN-Gnrxmill-)
 ¿Cómo se relacionan las clases?
 
 Hay 5 tipos:
@@ -30,7 +30,7 @@ Hay 5 tipos:
 
 Asociación
 
-![Asociacion_img](![IMG_20190822_213925](https://user-images.githubusercontent.com/53326851/63643168-f2543400-c687-11e9-8dd8-1a2ac0b29016.jpg))
+
 
 Ejemplos:
 
