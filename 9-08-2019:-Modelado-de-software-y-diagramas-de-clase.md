@@ -14,9 +14,9 @@ _Modelo de dominio:_ En este no definimos métodos y solo se ponen clases/objeto
 
 _Diagramas de clase o vista estática:_ 
 Se le dice vista estática porque no se ve como se comporta el sistema en el momento de ejecución. Permite capturar la estructura de los objetos, se representa una clase.
-¿Cómo se representa una clase?
 
-[Clases_img](https://drive.google.com/open?id=1-umAJUil_tuBz5jWIX5rjN-Gnrxmill-)
+[¿Cómo se representa una clase?](https://drive.google.com/open?id=1-umAJUil_tuBz5jWIX5rjN-Gnrxmill-)
+
 ¿Cómo se relacionan las clases?
 
 Hay 5 tipos:
@@ -28,21 +28,18 @@ Hay 5 tipos:
 * Uso <<....>>
 
 
-Asociación
-
+[Ejemplos de asociación](https://drive.google.com/open?id=1-wimZQMweYP4OEb6IbjFZFhvwGW4a3z5)
 
 
 Ejemplos:
 
-* Agregación: Relación débil, si el contenedor deja de existir el cliente puede seguir existiendo.
+* [Agregación](https://drive.google.com/open?id=10-75Hh6o7fbci2gU8A_kp0vY4wBecY7_): Relación débil, si el contenedor deja de existir el cliente puede seguir existiendo.
 
-* Composición: Relación fuerte, si el contenedor deja de existir el contenido también.
+* [Composición](https://drive.google.com/open?id=1037D_jZHK64tkZ3Uba6ev-dlbiX4NoxV): Relación fuerte, si el contenedor deja de existir el contenido también.
 
 En ambas hay un contenedor y los contenidos
 
-Ejemplo de generalización:
-
-
+[Ejemplo de generalización](https://drive.google.com/open?id=104A9eteWciowpb-EobmRhiRnEmpXgQk_)
 
 
 Existen herramientas para crear diagramas de clase que generan código (forward engineering) o que a partir de código generan diagramas (reverse engineering). Por ejemplo: Microsoft Visio, Lucid Chart, IBM Rational Software Architect, DIA…
