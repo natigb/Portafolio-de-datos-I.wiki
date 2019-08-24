@@ -30,6 +30,8 @@ Hay 5 tipos:
 
 Asociación
 
+![](![IMG_20190822_213925](https://user-images.githubusercontent.com/53326851/63643168-f2543400-c687-11e9-8dd8-1a2ac0b29016.jpg))
+
 Ejemplos:
 
 * Agregación: Relación débil, si el contenedor deja de existir el cliente puede seguir existiendo.
