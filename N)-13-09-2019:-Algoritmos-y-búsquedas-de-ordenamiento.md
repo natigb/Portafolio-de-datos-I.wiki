@@ -40,7 +40,9 @@ Determinamos la complejidad según la cantidad de comparaciones que realizan.
 
 Existen varios tipos:
 
-Selection Sort: Busca en una lista al menor y lo pone en otra lista y lo "tacha". Eso es ineficiente porque utliza 2 estructuras. El selection sort utiliza solo una porque busca al menor y le hace un swap.
+# Selection Sort: 
+
+Busca en una lista al menor y lo pone en otra lista y lo "tacha". Eso es ineficiente porque utliza 2 estructuras. El selection sort utiliza solo una porque busca al menor y le hace un swap.
 
 Big O (Notación asintótica): ((n^2)-n)/2 se toma el de mayor complejidad entonces es n^2 
 
