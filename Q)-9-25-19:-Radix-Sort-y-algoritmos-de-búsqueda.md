@@ -50,3 +50,11 @@ Funciones hash:
 Restas sucesivas
 
 Arimética Modular: Función modulo
+
+Mid-Square Method: Eleva al cuadrado el valor de llave y toma los dos/tres... digitos del centro
+
+Trucate: Ignora parte de la llave y usa el resto como el índice
+
+Folding Method: Divide la llave en partes y le aplica operaciones ariméticas a cada una de las partes 
+
+El problema de los hash son las colisiones: 2 llaves asociadas al mismo índice. La función se debe escoger para evitar la mayor cantidad de colisiones posibles. Hay que gestionar las colisiones para que no de tantos problemas.
