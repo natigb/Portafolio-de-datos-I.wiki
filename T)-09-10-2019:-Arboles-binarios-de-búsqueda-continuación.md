@@ -13,7 +13,7 @@ Actividad para despertarse
 
 ***
 
-**Arboles AVL (Adelson-Velskii and Landis):**
+# Arboles AVL (Adelson-Velskii and Landis):
 
 Es un ABB que tiene una condición de balanceo que nos va a asegurar que en los 2 lados del árbol se mantenga al mismo nivel y que la complejidad se mantenga O(logN).
 
