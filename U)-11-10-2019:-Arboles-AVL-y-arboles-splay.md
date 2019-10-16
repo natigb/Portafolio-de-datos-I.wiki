@@ -54,7 +54,10 @@ n2.right = n;
 n = n2;
 
 
-# Arboles Splay
+***
+
+
+# Splay Tree
 
 Es una implementación más eficiente del BST que se enfoca en reducir el tiempo de acceso.
 
