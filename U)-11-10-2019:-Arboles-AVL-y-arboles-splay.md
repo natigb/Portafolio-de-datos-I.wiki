@@ -17,7 +17,7 @@ n1.right = n;
 
 n=n1;
 
-IMAGEN 
+[Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/AVLleft-left.jpg) 
 
 **Caso right- right**
 
@@ -65,16 +65,17 @@ Splay es entender. Siempre que se consulta o se hace una acción en un nodo el �
 
 No hay altura o balanceo de datos.
 
-Tienne trs tipos de rotaciones:
+Tiene tres tipos de rotaciones:
 
 * Zig o rotacion simple: Cuando x no es raíz y lo necesitamos rotar, si el padre de x es la raíz se rota x y la raíz. Es igual a la rotación simple de AVL
 
+[Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/Splay.jpg)
 
-* Zig-Zag: Involucra a un nodo X, un nodo padre de X (P) y un nodo abuelo de X (G), con la condición que X debe ser hijo derecho y P un hijo izquierdo. De lo contrario es un Zag-Zig.
+* [Zig-Zag](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/zigzag.jpg): Involucra a un nodo X, un nodo padre de X (P) y un nodo abuelo de X (G), con la condición que X debe ser hijo derecho y P un hijo izquierdo. De lo contrario es un Zag-Zig.
 
-* Zig-Zig: Tenemos los nodos P y X y ambos son hijos izquierdos (X de P y P de G). Buscar como funciona a nivel de lógica 
+* [Zig-Zig](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/zigzig.jpg): Tenemos los nodos P y X y ambos son hijos izquierdos (X de P y P de G). Buscar como funciona a nivel de lógica 
 
-Operariones de Splay Trees:
+Operaciones de Splay Trees:
 
 * Insertar: Si yo inserto un elemento, ese nuevo elemento se debe convertir en la raíz
 * Find: Si hago una búsqueda y lo encuentro, el nodo que encontré es la raíz. Si la búsqueda no es satisfactoria el último nodo comparado pasa a ser raíz.
