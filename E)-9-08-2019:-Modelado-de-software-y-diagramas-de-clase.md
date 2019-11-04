@@ -29,18 +29,18 @@ Hay 5 tipos:
 * Uso <<....>>
 
 
-[Ejemplos de asociación](https://drive.google.com/open?id=1-wimZQMweYP4OEb6IbjFZFhvwGW4a3z5)
+[Ejemplos de asociación](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Ejemplos%20de%20asociaciones.jpg)
 
 
 Ejemplos:
 
-* [Agregación](https://drive.google.com/open?id=10-75Hh6o7fbci2gU8A_kp0vY4wBecY7_): Relación débil, si el contenedor deja de existir el cliente puede seguir existiendo.
+* [Agregación](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/agregacion.jpg): Relación débil, si el contenedor deja de existir el cliente puede seguir existiendo.
 
-* [Composición](https://drive.google.com/open?id=1037D_jZHK64tkZ3Uba6ev-dlbiX4NoxV): Relación fuerte, si el contenedor deja de existir el contenido también.
+* [Composición](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/composicion.jpg): Relación fuerte, si el contenedor deja de existir el contenido también.
 
 En ambas hay un contenedor y los contenidos
 
-[Ejemplo de generalización](https://drive.google.com/open?id=104A9eteWciowpb-EobmRhiRnEmpXgQk_)
+[Ejemplo de generalización](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/generalizacion.jpg)
 
 
 Existen herramientas para crear diagramas de clase que generan código (forward engineering) o que a partir de código generan diagramas (reverse engineering). Por ejemplo: Microsoft Visio, Lucid Chart, IBM Rational Software Architect, DIA…
