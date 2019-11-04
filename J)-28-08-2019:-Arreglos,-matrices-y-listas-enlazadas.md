@@ -30,11 +30,13 @@ Características:
 4. El nodo contiene información del dato que se está almacenando y tambien una referencia al nodo siguiente es decir la dirección de memoria en la que se encuentra el otro nodo.
 5. El último nodo de la lista apunta a null
 
-[Como se representa una lista.img](https://drive.google.com/open?id=10qVd1p79TUEXgyHThQU4UczMzUxndhII)
+[Como se representa una lista.img](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/listas/representarlista.jpg)
 
-Para insertar otro nodo se debe crear uno auxiliar para poder llegarle a los demás nodos. [Como insertar un elemento en una posición dada.img](https://drive.google.com/open?id=10qVd1p79TUEXgyHThQU4UczMzUxndhII)
+Para insertar otro nodo se debe crear uno auxiliar para poder llegarle a los demás nodos. [Como insertar un elemento en una posición dada.img](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/listas/insertarenindexlista.jpg)
 
-[Para eliminar un nodo.img](https://drive.google.com/open?id=10qVd1p79TUEXgyHThQU4UczMzUxndhII)
+[Para eliminar un nodo.img](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/listas/eliminarenindexlista1.jpg)
+
+[Eliminar primer nodo.img](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/listas/eliminarprimero%20lista.jpg)
 
 Si hay un espacio de memoria que no se esté referenciando el recolector de basura de Java lo borra. Para que Java no borre la lista hay que definir una cabeza de la lista.
 
