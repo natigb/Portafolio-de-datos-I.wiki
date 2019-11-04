@@ -14,8 +14,8 @@ Los nodos almacenan datos y referencias a otros nodos. Es una especialización d
 Son pequeños en el tope y conforme bajas se hacen mas grandes.
 
 **Tipos:** 
-* Binary trees: Solo existe una ruta entre dos pares de nodos, solo tienen dos hijos : izquierdo, derecho, tiene niveles.
-IMAGEN 
+* [Binary trees:](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/binario.jpg) Solo existe una ruta entre dos pares de nodos, solo tienen dos hijos : izquierdo, derecho, tiene niveles.
+
 
 * Heap trees
 * AVL
@@ -50,11 +50,13 @@ Un árbol es binario si tiene a los sumo 2 hijos. Todos los nodos tienen 0,1 o 2
 
 Si para todos los nodos se cumple que el hijo izquierdo es menor al nodo padre y el hijo derecho es mayor que el padre el árbol es un arbol binario de búsqueda.
 
-En un árbol puede estar desbalanceado cuando en uno de los lados hay más de 2 niveles que en el otro lado.
+En un árbol puede estar [desbalanceado](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/desbalanceado.jpg) cuando en uno de los lados hay más de 2 niveles que en el otro lado.
 
 **Arboles binarios de búsqueda**
 
 Normalmente se pueden implementar utilizando estructuras de datos lineales que sean dinámicos pero también se pueden utilizar arreglos.
+
+[Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/ABB.jpg)
 
 Operaciones en los Arboles binarios de busqueda
 
