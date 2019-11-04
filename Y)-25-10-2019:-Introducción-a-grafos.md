@@ -42,13 +42,13 @@ El grafo se puede implementar de dos maneras: Con arreglos bidimensionales o mat
 
 Si el grafo es denso (muchos arcos) mejor una matriz de adyacencia y si no es denso mejor una lista enlazada.
 
-1. Matriz de adyacencia:
+[1. Matriz de adyacencia:](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Grafos/MatListdeAdj.jpg)
 
 Los nodos pueden represenarse por una matriz A y para llenarla se coloca:
 
 Un 0 si no hay un arco entre ellos y un 1 si tiene un arco. También en caso de que tengan un peso en lugar de de poner un 1 se pone el peso
 
-2. Lista de adyacencia:
+[2. Lista de adyacencia:](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Grafos/MatListdeAdj.jpg)
 
 Cada nodo representa un elemento 
 
@@ -57,8 +57,8 @@ Cada nodo representa un elemento
 
 Es visitar todos los nodos iniciando de un nodo específico.
 
-- Breadth First: Utiliza una cola que almacena los vértices marcados. Procesados en FIFO
-- Depth First: Utilizauna pila. LIFO para procesar el orden. 
+- [Breadth First](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Grafos/Recorrer.jpg): Utiliza una cola que almacena los vértices marcados. Procesados en FIFO
+- [Depth First](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Grafos/Recorrer.jpg): Utilizauna pila. LIFO para procesar el orden. 
 
 ## Dijkstra
 Edsger Dijkstra
@@ -66,3 +66,5 @@ Edsger Dijkstra
 Uno de los problemas mas comunes es determinar la ruta más corta entre un par de nodos. El largo de la ruta es sumar los pesos.
 
 El algoritmo encuentra la ruta más corta de un nodo origen a cualquier otro. Es un algoritmo ávido voraz que selecciona la mejor solución en cada paso.
+
+[Ejemplo gráfico del algoritmo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Grafos/Dijkstra.jpg)
