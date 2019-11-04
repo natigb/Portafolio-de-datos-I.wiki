@@ -2,7 +2,7 @@
 
 Un árbol que se puede implementar con colas de prioridad. Se puden meter cosas en el stack y el árbol por lo que hay que manejar bien la memoria ya que el stack crece hacia abajo y el heap crece hacia arriba.
 No puede tener más de dos hijos.
-El heap 
+[El heap; ](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/Heap.jpg)
 * Es completo: Completa y correctamente lleno, leyendo de izq a der, de arriba hacia bajo cuando encuentre un nodo vacío no hay más nodos después de él.
 * Debe implementarse con arreglos: Que la información del heap se guarde en u arreglo
 * Satisfaga la condición del heap: Cada nodo satisface la condición que las llaves de los nodos son mayores que las llaves de sus hijos.
@@ -27,7 +27,7 @@ Por ser una cola de prioridad el que tiene mayor llave es el elemento con más p
 
 El nombre implica que cada nodo puede tener una cantidad cualquiera de hijos. También conocido como árbol general, árbol no binario o árbol k-ario. 
 
-Para acceder a los hijos de un padre hay un método para acceder el hijo más a la izquierda y para acceder al hermano a la derecha.
+Para acceder a los hijos de un padre hay un método para acceder el hijo más a la izquierda y para acceder al hermano a la derecha. [Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/N-ary.jpg)
 
 
 ***
@@ -37,4 +37,4 @@ Para acceder a los hijos de un padre hay un método para acceder el hijo más a 
 
  Todos los árboles anteriores han sido almacenados en memoria principal. Existen árboles que se implementan en disco duro. Hay casos en que la data crece y ya la máquina se queda sin memoria entonces se almacena en un disco duro y tengo más capacidad de almacenamiento preo la velocidad de lectura es muy poca, gano en almacenamiento pero pierdo en rendimiento. DEbe posicionar la cabeza de lectura y escritura a lo que se quiere leer y hay que esperar a que transforme los pulsos electromagnéticos a 1s y 0s.
 
-Por eso se necesita una estructura que minimize el impacto de ese tiempo de latencia. La estructura de datos que se utiliza son los árboles B.
+Por eso se necesita una estructura que minimize el impacto de ese tiempo de latencia. La estructura de datos que se utiliza son los [árboles B](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Arboles/B.jpg).
