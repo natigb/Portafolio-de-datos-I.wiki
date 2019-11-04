@@ -28,7 +28,7 @@ Cuando aplica: Cuando se quiere dar una vista simplificada al cliente de un sist
 Desacopla al cliente del sistema.
 (Acoplamiento (Independencia entre módulos) y cohesión (dependencia entre módulos))
 
-[Ejemplo](https://drive.google.com/open?id=10iiUbehFzWIxoiYcGJ24SxJbE_i7PJl2)
+[Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/facade.jpg)
 
 * Adapter: 
 
@@ -48,7 +48,7 @@ Colaboraciones: El objeto observado y los observadores
 
 Cuando aplica: Cuando hay objetos que dependan de otro objeto.
 
-[Ejemplo](https://drive.google.com/open?id=10HI3rh_XVrRfTYkeaL8IqA-zFuA-87eh)
+[Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/observer.jpg)
 
 
 ***
@@ -56,7 +56,7 @@ Cuando aplica: Cuando hay objetos que dependan de otro objeto.
 
 Arquitectura: Tecnologías que se van a utilizar para dar solución a un problema. 
 
-[Ejemplo](https://drive.google.com/open?id=10JBQRaTyE0ZsNUVd07_KGZ5NTdV4sCMO)
+[Ejemplo](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/42258cab-e795-4a73-bdc8-a019f80de873.jpg)
 	
 
 
