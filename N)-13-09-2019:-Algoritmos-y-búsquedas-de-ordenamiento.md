@@ -46,7 +46,7 @@ Busca en una lista al menor y lo pone en otra lista y lo "tacha". Eso es inefici
 
 Big O (Notación asintótica): ((n^2)-n)/2 se toma el de mayor complejidad entonces es n^2 
 
-[Selection](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Ordenamiento/selection.jpg)
+[Iteracionse (ejemplo)](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Ordenamiento/selection.jpg)
 
 
 
