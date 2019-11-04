@@ -15,7 +15,8 @@ _Modelo de dominio:_ En este no definimos métodos y solo se ponen clases/objeto
 _Diagramas de clase o vista estática:_ 
 Se le dice vista estática porque no se ve como se comporta el sistema en el momento de ejecución. Permite capturar la estructura de los objetos, se representa una clase.
 
-[¿Cómo se representa una clase?](https://drive.google.com/open?id=1-umAJUil_tuBz5jWIX5rjN-Gnrxmill-)
+
+[¿Cómo se representa una clase?](https://github.com/natigb/Portafolio-de-datos-I/blob/master/img/Como%20se%20representa%20una%20clase.jpg)
 
 ¿Cómo se relacionan las clases?
 
